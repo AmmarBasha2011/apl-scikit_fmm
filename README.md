@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة scikit_fmm للغة APL
 
 مكتبة skfmm للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skfmm`.
